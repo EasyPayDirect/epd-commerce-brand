@@ -2,7 +2,7 @@
   "_generated_by": "templates/build.py. Edit the script, then rerun.",
   "id": "two-payment-options",
   "title": "Two payment options",
-  "purpose": "Explain Process Now and Easy Pay Direct side by side, built on the Foundation section. For a single option, see assets/examples/ stories.",
+  "purpose": "Explain ProcessNow and Easy Pay Direct side by side, built on the Foundation section. For a single option, see assets/examples/ stories.",
   "version": "1.0",
   "updated": "2026-10-15",
   "backgrounds": {
@@ -46,8 +46,8 @@
     "kind": "option-cards",
     "source": "assets/logos/process-now-white.png, assets/logos/easy-pay-direct-white.png",
     "rules": [
-      "Two equal cards, Process Now first. Each card: option logo or name, one fit line, one timing line.",
-      "Card copy is fixed. Process Now: 'Low-risk, lower-volume businesses. Approval is often same day.' Easy Pay Direct: 'Full underwriting and white-glove service. Typically 1 to 3 days.'",
+      "Two equal cards, ProcessNow first. Each card: option logo or name, one fit line, one timing line.",
+      "Card copy is fixed. ProcessNow: 'Low-risk, lower-volume businesses. Approval is often same day.' Easy Pay Direct: 'Full underwriting and white-glove service. Typically 1 to 3 days.'",
       "Card fill rgba(255,255,255,.06), 1px rgba(141,202,255,.25) border, 16px radius.",
       "The Foundation diagram (assets/diagrams/foundation-diagram.png) may replace the cards in landscape."
     ]
@@ -73,7 +73,7 @@
   "example_copy": {
     "eyebrow": "TWO WAYS TO PROCESS",
     "headline": "Same platform.\nSame dashboard.\nSame catalog.",
-    "body": "Process Now or Easy Pay Direct. Your choice.",
+    "body": "ProcessNow or Easy Pay Direct. Your choice.",
     "cta": "SEE PAYMENT OPTIONS"
   },
   "formats": {
@@ -341,6 +341,6 @@
   "fixed_copy": {
     "headline_default": "Same platform. Same dashboard. Same catalog.",
     "headline_line_breaks": "One sentence per line, in every format.",
-    "body_default": "Process Now or Easy Pay Direct. Your choice."
+    "body_default": "ProcessNow or Easy Pay Direct. Your choice."
   }
 }

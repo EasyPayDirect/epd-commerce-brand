@@ -13,16 +13,16 @@ Powered by Easy Pay Direct. EPD Commerce is a DBA of Easy Pay Direct LLC.
 Lead with payments. Build up from there. Every piece of content follows this order, even if it only covers one level.
 
 1. **Accept payments.** Take payments on your existing website, connected carts, checkouts, and payment links. Buyers pay how they want.
-2. **Two processing options.** Process Now for a fast start, or Easy Pay Direct for full underwriting and white-glove service. Same platform. Same dashboard. Same catalog. See `messaging-kit/payment-options.md`.
-3. **Tools built on top.** Revenue Recovery, The Professor, AI Product Landing Pages, Custom Fields, and the rest, organized by capability: Create, Analyze, React, Transact. See `messaging-kit/capabilities/`.
+2. **Two processing options.** ProcessNow for a fast start, or Easy Pay Direct for full underwriting and white-glove service. Same platform. Same dashboard. Same catalog. See `messaging-kit/payment-options.md`.
+3. **AI and tools built on top.** Revenue Recovery, The Professor, AI Indexed Landing Pages, Custom Fields, and the rest, organized by capability: Create, Analyze, React, Transact. See `messaging-kit/capabilities/`.
 
-AI and agentic commerce are part of level 3, not the headline, unless the audience is specifically AI-focused.
+Payments come first, but AI is for everyone. Every business owner is using AI or soon will be. Show AI in every piece, in plain language, as something a named feature does: The Professor answers and acts, Revenue Recovery wins back failed payments, AI Indexed Landing Pages and Agentic Commerce put products in front of buyers and AI shoppers.
 
 ## Lines
 
 **Primary line (homepage hero):** Built to accept payments from humans and agents.
 
-**For AI-focused audiences only** (agentic commerce content, AI partners, developer audiences):
+**AI lines** (approved anywhere):
 
 - Most AI helps you write faster. EPD Commerce helps you run better.
 - Agentic inside and out.

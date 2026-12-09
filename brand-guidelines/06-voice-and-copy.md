@@ -15,7 +15,7 @@ Most readers come to EPD Commerce to accept payments. Open with what they get, t
 Use sparingly and only where it fits the audience.
 
 - Most platforms tell you a payment failed. EPD Commerce does something about it. (any audience)
-- Most AI helps you write faster. EPD Commerce helps you run better. (AI-focused audiences only)
+- Most AI helps you write faster. EPD Commerce helps you run better. (any audience)
 
 ## Do
 

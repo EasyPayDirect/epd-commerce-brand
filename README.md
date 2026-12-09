@@ -40,7 +40,7 @@ brand-guidelines/
   06-voice-and-copy.md
   07-how-to-talk-about-features.md   Naming and release status
 messaging-kit/
-  payment-options.md           Process Now and Easy Pay Direct
+  payment-options.md           ProcessNow and Easy Pay Direct
   capabilities/                Create, Analyze, React, Transact (CART)
   features/                    One file per named feature
 assets/

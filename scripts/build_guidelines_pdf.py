@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / "assets"
 OUT = ROOT / "docs" / "epd-commerce-brand-guidelines.pdf"
 TODAY = dt.date.today().isoformat()
-VERSION = "V3"
+VERSION = "V4"
 
 # ---------------------------------------------------------------- tokens (04-color.md)
 INK = HexColor("#0E1422")
@@ -501,7 +501,7 @@ def build(story, g, names, claims, feats, caps, po):
     toc = [("01", "Brand at a glance", "What EPD Commerce is, the messaging hierarchy, lines, trust anchors"),
            ("02", "Logo system", "Lockups, files, clearspace, misuse"),
            ("03", "Capabilities", "Create, Analyze, React, Transact"),
-           ("04", "Processing options", "Process Now, Easy Pay Direct, payment methods"),
+           ("04", "Processing options", "ProcessNow, Easy Pay Direct, payment methods"),
            ("05", "Color and buttons", "Surfaces, dark panels, gradients, buttons, shadows"),
            ("06", "Typography", "Website components and social graphic sizes"),
            ("07", "Voice and copy", "How we sound, do and don't, names"),
@@ -894,14 +894,14 @@ def build(story, g, names, claims, feats, caps, po):
     story.append(table(next(v for k, v in s["Release status"] if k == "table"), widths=[1.2, 2.6, 2.7]))
     story += [Paragraph(inline(v), S["small"]) for k, v in s["Release status"] if k == "p" and "four values" not in v]
 
-    page_head(story, "Features", "Approved feature copy.", "Shipped features with approved copy and screenshots in the repo. Use the one-liner as written.")
-    shots = {"ai-product-landing-pages": "1-landscape.png", "revenue-recovery": "1-landscape.png",
+    page_head(story, "Features", "Approved feature copy.", "Shipped features with approved copy. Screenshots appear where the repo has approved ones. Use the one-liner as written.")
+    shots = {"ai-indexed-landing-pages": "1-landscape.png", "revenue-recovery": "1-landscape.png",
              "the-professor": "3-landscape.png", "custom-fields": "1-landscape.png"}
     fcells = []
     fw = (CW - 10) / 2
     for f in sorted(feats, key=lambda f: [c[0] for c in caps].index(f["capability"]) if f["capability"] in [c[0] for c in caps] else 9):
         shot = A / "epd-commerce-features" / f["slug"] / shots.get(f["slug"], "1-landscape.png")
-        inner = [framed(shot, fw - 24, 1.45 * inch, TINT), Spacer(1, 8),
+        inner = ([framed(shot, fw - 24, 1.45 * inch, TINT), Spacer(1, 8)] if shot.exists() else []) + [
                  Paragraph(f"{f['capability'].upper()} / {f['status'].upper()}", st("fs", fontName="Mono-Medium", fontSize=7, textColor=LINK, spaceAfter=3)),
                  Paragraph(f["canonical_spelling"], st("fn", fontName="Sans-Medium", fontSize=14, leading=18, textColor=INK, spaceAfter=3)),
                  Paragraph(inline(f["one_liner"]), S["cell"])]

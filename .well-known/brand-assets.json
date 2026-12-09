@@ -21,14 +21,14 @@
     "primary_line": "Built to accept payments from humans and agents.",
     "messaging_hierarchy": [
       "Accept payments",
-      "Two processing options: Process Now and Easy Pay Direct",
+      "Two processing options: ProcessNow and Easy Pay Direct",
       "Tools built on top: Transact, React, Analyze, Create"
     ],
     "ai_audience_lines": [
       "Most AI helps you write faster. EPD Commerce helps you run better.",
       "Agentic inside and out."
     ],
-    "ai_audience_rule": "Use AI-first lines only for AI-focused audiences. Lead with payments everywhere else.",
+    "ai_audience_rule": "Payments first, AI for everyone. Lead with payments, and show AI in every piece as something a named feature does. AI is not reserved for AI-focused audiences.",
     "supporting_lines": [
       "Same platform. Same dashboard. Same catalog.",
       "Change rails without changing how you operate.",
@@ -289,7 +289,7 @@
       },
       {
         "path": "assets/logos/process-now-white.png",
-        "use": "Process Now logo. Only where the two options are explained.",
+        "use": "ProcessNow logo. Only where the two options are explained.",
         "backgrounds": [
           "dark"
         ],
@@ -327,7 +327,7 @@
     "diagrams": [
       {
         "path": "assets/diagrams/foundation-diagram.png",
-        "use": "Foundation diagram: one platform layer over Process Now and Easy Pay Direct.",
+        "use": "Foundation diagram: one platform layer over ProcessNow and Easy Pay Direct.",
         "backgrounds": [
           "dark"
         ],
@@ -420,7 +420,7 @@
       {
         "path": "assets/examples/story-process-now.png",
         "source": "assets/examples/story-process-now.svg",
-        "use": "Finished Process Now story. Reference for the two payment options and payments benefit families.",
+        "use": "Finished ProcessNow story. Reference for the two payment options and payments benefit families.",
         "partner_use": "approved"
       },
       {

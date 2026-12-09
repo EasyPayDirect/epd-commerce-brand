@@ -32,7 +32,7 @@ That file has an `images:` frontmatter block that maps each file here to its int
 
 - `the-professor/`: plain-English data queries with charts and summaries
 - `custom-fields/`: merchant-defined product fields
-- `ai-product-landing-pages/`: AI-generated product landing pages
+- `ai-indexed-landing-pages/`: AI-generated product landing pages
 
 ## How the release bot uses these
 

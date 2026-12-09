@@ -23,12 +23,12 @@ The horizontal lockup is the default. Diamond mark with white "EPD" inside, ital
 | `assets/logos/epdc-stacked.png` | Square and narrow vertical spaces | Light |
 | `assets/logos/epdc-mark-on-dark.svg` | Standalone diamond mark: white diamond, navy EPD | Dark |
 | `assets/logos/epdc-mark-on-light.svg` | Standalone diamond mark: navy diamond, white EPD | Light |
-| `assets/logos/process-now-white.png` | Process Now logo, white | Dark only |
+| `assets/logos/process-now-white.png` | ProcessNow logo, white | Dark only |
 | `assets/logos/easy-pay-direct-white.png` | Easy Pay Direct logo, white | Dark only |
 
 The diamond mark alone is for avatars, favicons, app icons, and small corner placements. Never use it inline in a sentence in place of "EPD."
 
-Process Now and Easy Pay Direct logos appear only in content that explains the two processing options. They never replace the EPD Commerce logo.
+ProcessNow and Easy Pay Direct logos appear only in content that explains the two processing options. They never replace the EPD Commerce logo.
 
 ## Clearspace and minimum size
 

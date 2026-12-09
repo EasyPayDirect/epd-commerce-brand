@@ -1,6 +1,6 @@
 {
   "_about": "The single authoritative list of names for EPD Commerce. Every other file in this repo points here instead of repeating definitions. If a name is not in this file, do not invent one. Use 'canonical' exactly as written, including capitalization. Replace anything in 'never' with 'canonical'.",
-  "updated": "2026-11-02",
+  "updated": "2026-12-09",
   "brands": [
     {
       "canonical": "EPD Commerce",
@@ -26,14 +26,15 @@
   ],
   "processing_options": [
     {
-      "canonical": "Process Now",
+      "canonical": "ProcessNow",
       "role": "Auto-boarded processing option for low-risk, lower-volume businesses.",
       "never": [
-        "ProcessNow",
+        "Process Now",
+        "PROCESSNOW",
         "Process-Now",
         "the starter rail"
       ],
-      "notes": "Descriptions like 'near-instant approval rail' are fine with or without the name."
+      "notes": "One word, capital P and N. Decision 2026-12-09. ProcessNOW appears in some code and older materials; use ProcessNow in all copy. Descriptions like 'near-instant approval rail' are fine with or without the name."
     },
     {
       "canonical": "Easy Pay Direct",
@@ -50,7 +51,7 @@
     {
       "canonical": "processing rail",
       "scope": "EPD Commerce only",
-      "meaning": "The merchant account arrangement behind a merchant's payments. Process Now or Easy Pay Direct.",
+      "meaning": "The merchant account arrangement behind a merchant's payments. ProcessNow or Easy Pay Direct.",
       "notes": "Approved for EPD Commerce materials. Do not carry 'rail' into Easy Pay Direct merchant communications, which follow the Easy Pay Direct white label framework."
     },
     {
@@ -183,22 +184,96 @@
       ]
     },
     {
-      "canonical": "AI Product Landing Pages",
-      "slug": "ai-product-landing-pages",
+      "canonical": "AI Indexed Landing Pages",
+      "slug": "ai-indexed-landing-pages",
       "capability": "Create",
       "never": [
+        "AI Product Landing Pages (retired name)",
+        "AI Indexed Product Pages",
         "AI landing pages (as the feature name)",
         "AI-generated landing pages"
       ],
-      "notes": "The site also describes these as 'one-click landing pages' and 'AI-optimized landing pages'. Those are approved descriptions, not alternate names."
+      "notes": "Renamed from AI Product Landing Pages on 2026-12-09. 'One-click landing pages' and 'AI-optimized landing pages' are approved descriptions, not alternate names."
     },
     {
       "canonical": "Easy Charge",
-      "slug": null,
+      "slug": "easy-charge",
       "capability": "Transact",
       "never": [
         "EasyCharge",
         "easy charge"
+      ]
+    },
+    {
+      "canonical": "Payment Links",
+      "slug": "payment-links",
+      "capability": "Transact",
+      "never": [
+        "payment link (as the feature name)",
+        "hosted checkout (as the feature name)"
+      ]
+    },
+    {
+      "canonical": "Invoicing",
+      "slug": "invoicing",
+      "capability": "Transact",
+      "never": [
+        "invoice tool",
+        "billing invoices (as the feature name)"
+      ]
+    },
+    {
+      "canonical": "Metered Billing",
+      "slug": "metered-billing",
+      "capability": "Transact",
+      "never": [
+        "usage billing (as the feature name)",
+        "metered billing (beta)"
+      ]
+    },
+    {
+      "canonical": "Transaction Routing",
+      "slug": "transaction-routing",
+      "capability": "Transact",
+      "never": [
+        "smart routing",
+        "load balancing (as the feature name)"
+      ]
+    },
+    {
+      "canonical": "Agentic Commerce",
+      "slug": "agentic-commerce",
+      "capability": "Create",
+      "never": [
+        "AI Channels (as the feature name)",
+        "AI storefront"
+      ],
+      "notes": "The Agentic Commerce tab in Business & Store: Seller Profile, ChatGPT Storefront, and Google Merchant Center. Lowercase 'agentic commerce' is the general concept; capitalize when naming the tab."
+    },
+    {
+      "canonical": "ChatGPT Storefront",
+      "slug": "agentic-commerce",
+      "capability": "Create",
+      "never": [
+        "ChatGPT store",
+        "ChatGPT checkout (as the feature name)"
+      ]
+    },
+    {
+      "canonical": "EPD Gateway Sync",
+      "slug": "gateway-sync",
+      "capability": "Transact",
+      "never": [
+        "Gateway Sync (without EPD)",
+        "migration tool"
+      ]
+    },
+    {
+      "canonical": "Alerts",
+      "slug": "alerts",
+      "capability": "React",
+      "never": [
+        "notifications (as the feature name for Alerts)"
       ]
     }
   ]

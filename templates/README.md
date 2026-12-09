@@ -15,7 +15,7 @@ Specs for the EPD Commerce design studio. Each family comes in four formats:
 |---|---|---|---|
 | [payments-benefit.json](payments-benefit.json) | Payments benefit | Real payment-method marks | No |
 | [product-spotlight.json](product-spotlight.json) | Product spotlight | Real product screenshot | No |
-| [two-payment-options.json](two-payment-options.json) | Two payment options | Process Now and Easy Pay Direct cards | No |
+| [two-payment-options.json](two-payment-options.json) | Two payment options | ProcessNow and Easy Pay Direct cards | No |
 | [problem-solution.json](problem-solution.json) | Problem and solution | Optional illustration | Yes |
 | [partner-introduction.json](partner-introduction.json) | Partner introduction | Optional illustration, co-branded logos | Yes |
 
