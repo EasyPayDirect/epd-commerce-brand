@@ -20,7 +20,7 @@ Embedded Checkout puts the EPD Commerce checkout on a business's own website, fu
 - Turn it on under Settings > Checkout, in the Embedded Checkout tab next to Hosted Checkout.
 - Copy the embed code from any product, subscription plan, or payment link and paste it on any site.
 - Match the checkout to the site: font, accent color, corners, and field style, with a live preview.
-- Choose the payment methods it offers: cards, ACH, and buy now, pay later (Splitit, Sezzle, Payva).
+- Choose the payment methods it offers, including cards, ACH, and buy now, pay later.
 - Works for one-time purchases and subscription signups.
 - Set the thank-you content buyers see after paying.
 - Orders show Embedded Checkout as their source, with the page and campaign tags (UTMs) they came from.
