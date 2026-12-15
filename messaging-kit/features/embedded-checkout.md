@@ -5,7 +5,7 @@ canonical_spelling: "Embedded Checkout"
 capability: Transact
 status: in-development
 proper_noun: true
-one_liner: "The EPD Commerce checkout placed inside a business's own website or app, so buyers will pay without leaving the page."
+one_liner: "Put the EPD Commerce checkout for any product, subscription, or payment link directly on your own site with a short embed code."
 last_reviewed: 2026-12-15
 ---
 
@@ -13,18 +13,21 @@ last_reviewed: 2026-12-15
 
 ## What it is
 
-Embedded Checkout puts the EPD Commerce checkout directly on a business's own website or app. Buyers enter their payment details and pay on the page they are already on.
+Embedded Checkout puts the EPD Commerce checkout on a business's own website, funnel, or app. Buyers pay on the page they are already on, without being sent to a separate checkout page.
 
 ## How it works
 
-- The checkout loads in a secure frame on the business's page. Card details are entered inside the EPD Commerce checkout, not into the business's own site.
-- Each checkout is tied to the business's site, so it only runs where the business placed it.
-- Payments run on the business's EPD Commerce account, through ProcessNow or Easy Pay Direct.
-- It is being built first for the EPD Commerce WooCommerce integration.
+- Turn it on under Settings > Checkout, in the Embedded Checkout tab next to Hosted Checkout.
+- Copy the embed code from any product, subscription plan, or payment link and paste it on any site.
+- Match the checkout to the site: font, accent color, corners, and field style, with a live preview.
+- Choose the payment methods it offers: cards, ACH, and buy now, pay later (Splitit, Sezzle, Payva).
+- Works for one-time purchases and subscription signups.
+- Set the thank-you content buyers see after paying.
+- Orders show Embedded Checkout as their source, with the page and campaign tags (UTMs) they came from.
 
 ## How to talk about it
 
 - Status is in-development: on staging, not released. Write about it in the future tense or as "coming soon," with no dates, until this file says `shipped`.
 - "Embedded Checkout" is the name used in the platform. Capitalize it as a feature name.
-- Embedded Checkout keeps buyers on the business's page. Payment Links send buyers to a link. Use the right name for each.
+- Embedded Checkout keeps buyers on the business's page. Payment Links send buyers to a link. Hosted Checkout opens EPD Commerce's own checkout page.
 - Do not name a specific website builder, cart, or funnel platform (for example, ClickFunnels) as supported unless it is listed in this file.
