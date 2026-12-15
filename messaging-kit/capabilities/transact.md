@@ -15,7 +15,7 @@ Processing is the foundation of EPD Commerce. Businesses can take card payments 
 - **Easy Pay Direct:** a fully underwritten merchant account with thorough underwriting, a dedicated point of contact, and a setup designed for long-term processing.
 - **ProcessNow:** auto-boarding for low-risk, lower-volume businesses (generally under $25K a month) that want to start quickly. Approval is often same day.
 - Buyers can pay with Apple Pay, Google Pay, PayPal, Venmo, ACH, and buy now, pay later (Splitit, Klarna, Afterpay, Sezzle), on either rail.
-- Payment Links, Hosted Checkout, and Embedded Checkout as extra places to sell.
+- Payment Links and Hosted Checkout as extra places to sell, with Embedded Checkout coming soon.
 - Easy Charge, a virtual terminal for phone and in-person sales.
 - Invoicing with hosted invoices, PDFs, deposits, installments, recurring schedules, and automatic reminders.
 - Metered Billing for usage-based pricing.

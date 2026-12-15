@@ -224,7 +224,7 @@
         "inline checkout",
         "iframe checkout"
       ],
-      "notes": "The name used in the platform. Added 2026-12-15."
+      "notes": "The name used in the platform. Added 2026-12-15. In development (on staging); see the feature file for status."
     },
     {
       "canonical": "Invoicing",
