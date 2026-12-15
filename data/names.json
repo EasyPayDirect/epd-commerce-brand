@@ -1,6 +1,6 @@
 {
   "_about": "The single authoritative list of names for EPD Commerce. Every other file in this repo points here instead of repeating definitions. If a name is not in this file, do not invent one. Use 'canonical' exactly as written, including capitalization. Replace anything in 'never' with 'canonical'.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "brands": [
     {
       "canonical": "EPD Commerce",
@@ -212,6 +212,19 @@
         "payment link (as the feature name)",
         "hosted checkout (as the feature name)"
       ]
+    },
+    {
+      "canonical": "Embedded Checkout",
+      "slug": "embedded-checkout",
+      "capability": "Transact",
+      "never": [
+        "embedded checkout (mid-sentence)",
+        "embeddable checkout",
+        "checkout widget",
+        "inline checkout",
+        "iframe checkout"
+      ],
+      "notes": "The name used in the platform. Added 2026-12-15."
     },
     {
       "canonical": "Invoicing",
